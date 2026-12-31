@@ -43,6 +43,7 @@ assets/app-icon.png       앱과 동일한 메인 아이콘
 assets/fonts/             앱에서 사용하던 Jua 글꼴과 OFL 라이선스
 REVIEW.md                 근거 자료와 공개 전 확정할 사항
 LAUNCH.md                 사용자 결정과 출시 준비 순서
+MAIL-OPERATIONS.md        문의·답변의 보관과 증빙 기록 관리 절차
 .nojekyll                 정적 파일 그대로 게시
 ```
 
